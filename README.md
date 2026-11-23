@@ -2,6 +2,8 @@
 
 Aplicativo desktop em C# (Windows Forms) para controlar um cofrinho: depósitos, saques com limite diário e taxa, histórico de transações e saldo salvo entre uma execução e outra. As regras de negócio ficam numa biblioteca separada da interface e são cobertas por testes automatizados.
 
+![Tela do Cofrinho Digital](docs/images/1795455056725_image.png)
+
 ## Funcionalidades
 
 - **Depósitos e saques** com validação do valor (maior que zero e no máximo duas casas decimais)
